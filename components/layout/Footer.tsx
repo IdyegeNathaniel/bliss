@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Logo from "@/public/images/Logo.png";
-import { BsFacebook, BsInstagram, BsTwitterX } from "react-icons/bs";
+import { BsFacebook, BsInstagram, BsLinkedin, BsTwitterX, BsYoutube } from "react-icons/bs";
 
 const Footer: React.FC = () => {
   return (
@@ -46,8 +46,18 @@ const Footer: React.FC = () => {
         </div>
       </div>
 
-      <div className="my-6 flex">
+      <div className="my-6 flex items-center sm:justify-start">
         <p className="text-white">Follow Us:</p>
+        <div className="ml-4 flex gap-2">
+          {SocialLink.map((item, index) => (
+            <div
+              key={index}
+              className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full bg-[#0A2B4D] text-white transition-all duration-300 hover:bg-primary"
+            >
+              {item}
+            </div>
+          ))}
+        </div>
       </div>
       <hr className="my-4 w-full border-primary" />
 
@@ -73,5 +83,5 @@ export default Footer;
 
 
 const SocialLink = [
-  <BsTwitterX />, <BsInstagram />, <BsFacebook />
+  <BsInstagram />, <BsTwitterX />, <BsFacebook />, <BsYoutube />, <BsLinkedin />
 ]

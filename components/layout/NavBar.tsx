@@ -47,9 +47,9 @@ const NavBar: React.FC = () => {
         onClick={() => setMenu((prev) => !prev)}
       >
         {menu ? (
-          <X className="w-5 h-5" />
+          <X className="text-primary w-5 h-5" />
         ) : (
-          <Menu className="w-5 h-5" />
+          <Menu className="text-primary w-5 h-5" />
         )}
       </button>
 

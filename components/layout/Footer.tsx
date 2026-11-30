@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Logo from "@/public/images/Logo.png";
+import { BsFacebook, BsInstagram, BsTwitterX } from "react-icons/bs";
 
 const Footer: React.FC = () => {
   return (
@@ -69,3 +70,8 @@ const Footer: React.FC = () => {
 };
 
 export default Footer;
+
+
+const SocialLink = [
+  <BsTwitterX />, <BsInstagram />, <BsFacebook />
+]

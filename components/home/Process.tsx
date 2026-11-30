@@ -3,13 +3,13 @@ const Process: React.FC = () => {
     <section className="w-full bg-white px-4 py-16 sm:px-6 lg:py-20">
       <div className="container mx-auto flex flex-col items-center justify-center gap-5">
         <div className="max-w-2xl text-center">
-          <p className="text-primary text-base">
+          <p className="text-primary text-xs md:text-base">
             Comfortable rides, Seamless bookings
           </p>
-          <h2 className="text-3xl font-bold text-center uppercase leading-relaxed sm:text-4xl">
+          <h2 className="text-lg md:text-3xl font-bold text-center uppercase leading-relaxed sm:text-4xl">
             Your Journey, Made Better.
           </h2>
-          <p className="text-black/50 text-lg leading- mt-2">
+          <p className="text-black/50 text-[10px] md:text-lg leading- mt-2">
             Bliss Express makes road travel simple and affordable, giving you a
             smoother booking experience and more value for every journey.
           </p>

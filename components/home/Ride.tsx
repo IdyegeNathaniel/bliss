@@ -5,11 +5,11 @@ const Ride: React.FC = () => {
     <section className="w-full px-4 py-16 sm:px-6 lg:py-20">
       <div className="mx-auto flex w-full max-w-7xl flex-col items-center justify-center gap-5">
         <div className="text-center">
-          <p className="text-primary text-base">Travel in Comfort</p>
-          <h2 className="text-3xl font-bold font-nunito text-center uppercase leading-relaxed sm:text-4xl">
+          <p className="text-primary text-xs md:text-base">Travel in Comfort</p>
+          <h2 className="text-lg md:text-3xl  font-bold font-nunito text-center uppercase leading-relaxed sm:text-4xl">
             More than just a ride.
           </h2>
-          <p className="max-w-md text-black/50 text-lg text-center mt-2">
+          <p className="max-w-md text-black/50 text-[10px] md:text-lg text-center mt-2">
             We go beyond transportation to give you a complete travel
             experience.
           </p>

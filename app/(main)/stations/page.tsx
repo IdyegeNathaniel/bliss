@@ -1,9 +1,7 @@
 import React from 'react'
 
-const page = () => {
+export default function StationPage() {
   return (
-    <div>page</div>
+    <div>StationPage</div>
   )
 }
-
-export default page
